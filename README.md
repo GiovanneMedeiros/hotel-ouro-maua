@@ -1,16 +1,30 @@
-# React + Vite
+# Hotel Ouro de Mauá
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Landing page de um hotel em Mauá/SP, com reserva direta pelo WhatsApp.
 
-Currently, two official plugins are available:
+**Acesse:** https://hotel-ouro-maua.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## O que a página tem
 
-## React Compiler
+- Apresentação do hotel, quartos e comodidades, diferenciais e avaliações
+- Botões de reserva que abrem o WhatsApp com a mensagem já preenchida, inclusive por tipo de quarto
+- Mapa de localização incorporado (Google Maps)
+- Animações ao rolar a página, feitas com um hook próprio (`useScrollAnimation`)
+- Layout responsivo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Stack
 
-## Expanding the ESLint configuration
+React 19, Vite e Tailwind CSS, publicado na Vercel.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Como rodar
+
+```bash
+git clone https://github.com/GiovanneMedeiros/hotel-ouro-maua.git
+cd hotel-ouro-maua
+npm install
+npm run dev
+```
+
+## Autor
+
+**Giovanne Medeiros** · [GitHub](https://github.com/GiovanneMedeiros) · [LinkedIn](https://linkedin.com/in/giovanne-medeiros)
